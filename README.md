@@ -15,6 +15,10 @@ loss is written to TensorBoard.
 
 The dataset and event logs are local generated data and are excluded from Git.
 
+## Google Colab notebook
+
+You can also run the project in Google Colab using the [Colab notebook](https://colab.research.google.com/drive/1WPgxTpTLYoeUTDAG7LHO7dV7fyS38JaB?usp=sharing).
+
 ## Requirements
 
 Python, PyTorch, TensorBoard, spaCy, and a `torchtext` release that supports the legacy
